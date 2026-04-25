@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>XAMLViber.Daemon.HotReload</RootNamespace>
+    <Description>Source watcher and hot-reload engine for the XAMLViber daemon.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\XAMLViber.Abstractions\XAMLViber.Abstractions.csproj" />
+    <ProjectReference Include="..\XAMLViber.Daemon.BuildHost\XAMLViber.Daemon.BuildHost.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
+  </ItemGroup>
+
+</Project>

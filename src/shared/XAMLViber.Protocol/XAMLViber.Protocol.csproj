@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;netstandard2.0</TargetFrameworks>
+    <RootNamespace>XAMLViber.Protocol</RootNamespace>
+    <Description>Wire protocol for the XAMLViber toolchain (MCP-compatible messages and DTOs).</Description>
+    <PackageTags>mcp;protocol;xaml;debug;agent</PackageTags>
+    <PackageProjectUrl>https://github.com/xamlviber/xamlviber</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" />
+    <PackageReference Include="PolySharp" PrivateAssets="all" ExcludeAssets="runtime" Condition="'$(TargetFramework)' == 'netstandard2.0'" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\"/>
+  </ItemGroup>
+
+</Project>

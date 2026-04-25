@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;netstandard2.0</TargetFrameworks>
+    <RootNamespace>XAMLViber.Transport</RootNamespace>
+    <Description>WebSocket and named-pipe transports for XAMLViber.Protocol messages.</Description>
+    <PackageTags>mcp;transport;websocket;namedpipe;communication</PackageTags>
+    <PackageProjectUrl>https://github.com/xamlviber/xamlviber</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\XAMLViber.Protocol\XAMLViber.Protocol.csproj" />
+    <ProjectReference Include="..\XAMLViber.Abstractions\XAMLViber.Abstractions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="PolySharp" PrivateAssets="all" ExcludeAssets="runtime" Condition="'$(TargetFramework)' == 'netstandard2.0'" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\"/>
+  </ItemGroup>
+
+</Project>

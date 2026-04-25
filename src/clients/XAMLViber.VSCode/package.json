@@ -1,0 +1,101 @@
+{
+  "name": "xamlviber-vscode",
+  "displayName": "XAMLViber",
+  "description": "XAMLViber toolchain integration for VS Code.",
+  "version": "0.1.0",
+  "publisher": "xamlviber",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Debuggers",
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onDebug:xamlviber",
+    "onCommand:xamlviber.connect",
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "xamlviber.connect",
+        "title": "Connect to XAMLViber daemon"
+      },
+      {
+        "command": "xamlviber.showVisualTree",
+        "title": "Show Visual Tree"
+      },
+      {
+        "command": "xamlviber.refreshTree",
+        "title": "Refresh Visual Tree"
+      },
+      {
+        "command": "xamlviber.screenshot",
+        "title": "Capture Screenshot"
+      }
+    ],
+    "views": {
+      "xamlviber-activity": [
+        {
+          "id": "xamlviber.visualTree",
+          "name": "Visual Tree",
+          "when": "xamlviber.sessionActive"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "xamlviber-activity",
+          "title": "XAMLViber",
+          "icon": "$(debug)"
+        }
+      ]
+    },
+    "debuggers": [
+      {
+        "type": "xamlviber",
+        "label": "XAMLViber",
+        "program": "./out/debugAdapter.js",
+        "runtime": "node",
+        "configurationAttributes": {
+          "launch": {
+            "properties": {
+              "endpoint": {
+                "type": "string",
+                "description": "XAMLViber daemon endpoint (e.g., ws://127.0.0.1:9000)",
+                "default": ""
+              },
+              "token": {
+                "type": "string",
+                "description": "Authentication token",
+                "default": ""
+              },
+              "vsdbgPath": {
+                "type": "string",
+                "description": "Path to vsdbg binary (optional; defaults to netcoredbg)",
+                "default": ""
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -p . --watch",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/vscode": "^1.90.0",
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.4"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;netstandard2.0</TargetFrameworks>
+    <RootNamespace>XAMLViber.Runtime</RootNamespace>
+    <Description>In-process MCP server host for XAMLViber-instrumented apps.</Description>
+    <PackageTags>mcp;runtime;host;xaml;debug;framework</PackageTags>
+    <PackageProjectUrl>https://github.com/xamlviber/xamlviber</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\XAMLViber.Protocol\XAMLViber.Protocol.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Abstractions\XAMLViber.Abstractions.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Transport\XAMLViber.Transport.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="PolySharp" PrivateAssets="all" ExcludeAssets="runtime" Condition="'$(TargetFramework)' == 'netstandard2.0'" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\"/>
+  </ItemGroup>
+
+</Project>

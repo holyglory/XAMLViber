@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;netstandard2.0</TargetFrameworks>
+    <RootNamespace>XAMLViber.Runtime.Diagnostics</RootNamespace>
+    <Description>Diagnostics collector (binding errors, exceptions, logs, counters) for the runtime.</Description>
+    <PackageTags>mcp;diagnostics;runtime;tracing;debug;logging</PackageTags>
+    <PackageProjectUrl>https://github.com/xamlviber/xamlviber</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\XAMLViber.Protocol\XAMLViber.Protocol.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Abstractions\XAMLViber.Abstractions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="PolySharp" PrivateAssets="all" ExcludeAssets="runtime" Condition="'$(TargetFramework)' == 'netstandard2.0'" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Diagnostics.NETCore.Client" Condition="'$(TargetFramework)' == 'net10.0'" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\"/>
+  </ItemGroup>
+
+</Project>

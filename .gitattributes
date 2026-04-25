@@ -1,0 +1,73 @@
+# Auto detect text files and normalize line endings to LF
+* text=auto eol=lf
+
+# .NET and C# source files
+*.cs text eol=lf
+*.csx text eol=lf
+*.vb text eol=lf
+*.vbx text eol=lf
+
+# Project and solution files
+*.sln text eol=crlf
+*.csproj text eol=lf
+*.vbproj text eol=lf
+*.proj text eol=lf
+*.projitems text eol=lf
+*.shproj text eol=lf
+*.props text eol=lf
+*.targets text eol=lf
+
+# Build-related files
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.sh text eol=lf
+
+# Configuration files
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.xml text eol=lf
+*.config text eol=lf
+
+# Documentation
+*.md text eol=lf
+*.markdown text eol=lf
+*.txt text eol=lf
+
+# Exclude auto-generated files
+*.Designer.cs linguist-generated=true
+*.g.cs linguist-generated=true
+*.g.i.cs linguist-generated=true
+*.designer.cs linguist-generated=true
+
+# Binary files
+*.dll binary
+*.exe binary
+*.so binary
+*.dylib binary
+*.bin binary
+*.obj binary
+*.o binary
+
+# Archive files
+*.zip binary
+*.tar binary
+*.gz binary
+*.rar binary
+
+# Image files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.bmp binary
+*.svg text
+
+# Audio/Video
+*.mp3 binary
+*.mp4 binary
+*.mov binary
+*.avi binary
+*.mkv binary

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>XAMLViber.Daemon.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Moq" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\daemon\XAMLViber.Daemon\XAMLViber.Daemon.csproj" />
+    <ProjectReference Include="..\..\src\daemon\XAMLViber.Daemon.BuildHost\XAMLViber.Daemon.BuildHost.csproj" />
+    <ProjectReference Include="..\..\src\daemon\XAMLViber.Daemon.HotReload\XAMLViber.Daemon.HotReload.csproj" />
+    <ProjectReference Include="..\..\src\devices\XAMLViber.Devices.Desktop\XAMLViber.Devices.Desktop.csproj" />
+    <ProjectReference Include="..\..\src\runtime\XAMLViber.Runtime.Diagnostics\XAMLViber.Runtime.Diagnostics.csproj" />
+  </ItemGroup>
+
+</Project>

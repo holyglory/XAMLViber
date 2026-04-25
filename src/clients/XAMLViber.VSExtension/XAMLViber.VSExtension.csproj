@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.VisualStudio.Sdk/17.12.40391">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>XAMLViber.VSExtension</RootNamespace>
+    <Description>Visual Studio 2026 extension (out-of-proc) for XAMLViber.</Description>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\XAMLViber.Protocol\XAMLViber.Protocol.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Transport\XAMLViber.Transport.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Abstractions\XAMLViber.Abstractions.csproj" />
+    <ProjectReference Include="..\..\runtime\XAMLViber.Runtime.Core\XAMLViber.Runtime.Core.csproj" />
+  </ItemGroup>
+
+</Project>

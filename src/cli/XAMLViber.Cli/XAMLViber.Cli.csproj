@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>xvib</AssemblyName>
+    <RootNamespace>XAMLViber.Cli</RootNamespace>
+    <Description>xvib — the XAMLViber command-line driver.</Description>
+    <PublishSingleFile>true</PublishSingleFile>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Mcp/**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\XAMLViber.Protocol\XAMLViber.Protocol.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Abstractions\XAMLViber.Abstractions.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Transport\XAMLViber.Transport.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.CommandLine" />
+  </ItemGroup>
+
+</Project>

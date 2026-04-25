@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>XAMLViber.Runtime.Wpf</RootNamespace>
+    <Description>WPF platform adapter for the XAMLViber runtime.</Description>
+    <PackageTags>mcp;runtime;wpf;xaml;debug;windows</PackageTags>
+    <PackageProjectUrl>https://github.com/xamlviber/xamlviber</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <NoWarn>$(NoWarn);IDE0007;IDE0031;IDE0005;CA1310;CA1822;CA1305;CA1865;CA1859;CA1510;CA1866</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\XAMLViber.Runtime.Core\XAMLViber.Runtime.Core.csproj" />
+    <ProjectReference Include="..\XAMLViber.Runtime.Diagnostics\XAMLViber.Runtime.Diagnostics.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\"/>
+  </ItemGroup>
+
+</Project>

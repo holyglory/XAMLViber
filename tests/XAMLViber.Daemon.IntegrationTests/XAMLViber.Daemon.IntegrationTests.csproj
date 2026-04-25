@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>XAMLViber.Daemon.IntegrationTests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\daemon\XAMLViber.Daemon\XAMLViber.Daemon.csproj" />
+    <ProjectReference Include="..\..\src\daemon\XAMLViber.Daemon.BuildHost\XAMLViber.Daemon.BuildHost.csproj" />
+    <ProjectReference Include="..\..\src\devices\XAMLViber.Devices.Desktop\XAMLViber.Devices.Desktop.csproj" />
+    <ProjectReference Include="..\..\src\runtime\XAMLViber.Runtime.Core\XAMLViber.Runtime.Core.csproj" />
+    <ProjectReference Include="..\..\src\mcp\XAMLViber.Mcp.Tools\XAMLViber.Mcp.Tools.csproj" />
+    <ProjectReference Include="..\..\src\mcp\XAMLViber.Mcp.Facade\XAMLViber.Mcp.Facade.csproj" />
+  </ItemGroup>
+
+</Project>

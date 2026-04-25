@@ -1,0 +1,17 @@
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+TestResults/
+artifacts/
+*.nupkg
+*.snupkg
+XAMLViber.slnx
+
+# Node modules
+node_modules/
+*.vsix
+**/out/

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>XAMLViber.Mcp.Facade</RootNamespace>
+    <Description>Agent-facing MCP facade server for the XAMLViber daemon.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\XAMLViber.Protocol\XAMLViber.Protocol.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Abstractions\XAMLViber.Abstractions.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Transport\XAMLViber.Transport.csproj" />
+    <ProjectReference Include="..\XAMLViber.Mcp.Tools\XAMLViber.Mcp.Tools.csproj" />
+  </ItemGroup>
+
+</Project>

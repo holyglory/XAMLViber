@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>XAMLViber.Mcp.Tools</RootNamespace>
+    <Description>Concrete MCP tool implementations.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\XAMLViber.Protocol\XAMLViber.Protocol.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Abstractions\XAMLViber.Abstractions.csproj" />
+    <ProjectReference Include="..\..\runtime\XAMLViber.Runtime.Core\XAMLViber.Runtime.Core.csproj" />
+    <ProjectReference Include="..\..\runtime\XAMLViber.Runtime.Diagnostics\XAMLViber.Runtime.Diagnostics.csproj" />
+    <ProjectReference Include="..\..\daemon\XAMLViber.Daemon\XAMLViber.Daemon.csproj" />
+    <ProjectReference Include="..\..\daemon\XAMLViber.Daemon.BuildHost\XAMLViber.Daemon.BuildHost.csproj" />
+    <ProjectReference Include="..\..\daemon\XAMLViber.Daemon.HotReload\XAMLViber.Daemon.HotReload.csproj" />
+    <ProjectReference Include="..\..\daemon\XAMLViber.Daemon.DebugAdapter\XAMLViber.Daemon.DebugAdapter.csproj" />
+  </ItemGroup>
+
+</Project>

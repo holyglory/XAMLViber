@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>XAMLViber.Daemon</RootNamespace>
+    <AssemblyName>xamlviber-daemon</AssemblyName>
+    <Description>XAMLViber orchestrator daemon.</Description>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>false</SelfContained>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\XAMLViber.Protocol\XAMLViber.Protocol.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Abstractions\XAMLViber.Abstractions.csproj" />
+    <ProjectReference Include="..\..\shared\XAMLViber.Transport\XAMLViber.Transport.csproj" />
+    <ProjectReference Include="..\..\runtime\XAMLViber.Runtime.Core\XAMLViber.Runtime.Core.csproj" />
+    <ProjectReference Include="..\XAMLViber.Daemon.HotReload\XAMLViber.Daemon.HotReload.csproj" />
+    <ProjectReference Include="..\XAMLViber.Daemon.BuildHost\XAMLViber.Daemon.BuildHost.csproj" />
+    <ProjectReference Include="..\XAMLViber.Daemon.DebugAdapter\XAMLViber.Daemon.DebugAdapter.csproj" />
+    <ProjectReference Include="..\..\devices\XAMLViber.Devices.Android\XAMLViber.Devices.Android.csproj" />
+    <ProjectReference Include="..\..\devices\XAMLViber.Devices.Ios\XAMLViber.Devices.Ios.csproj" />
+    <ProjectReference Include="..\..\devices\XAMLViber.Devices.Desktop\XAMLViber.Devices.Desktop.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+  </ItemGroup>
+
+</Project>
